@@ -17,6 +17,12 @@ ctrl + b --> get inside the code
 
 @EqualsAndHashCode
 
+@AllArgsConstructor
+
+@NoArgsConstructor
+
+@Data
+
 
 
  
