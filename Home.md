@@ -13,4 +13,10 @@ ctrl + n --> find classes
 
 ctrl + f --> list of methods
 
+ctrl + b --> get inside the code
+
+@EqualsAndHashCode
+
+
+
  
